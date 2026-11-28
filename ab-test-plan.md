@@ -125,4 +125,6 @@ Any change after launch is logged here with its date and reason.
 | Date | What changed | Why |
 |---|---|---|
 | 17 Nov 2026 | Version B (`index-b.html`) launched on 17 November instead of 16 November. Data collection now runs 17 to 20 November. | Launch took one day longer than planned. It was still within the 17 November deadline, and no trials had been run yet, so the plan, prompt, assignment order and analysis are unchanged. |
-|---|---|---|
+| 25 Nov 2026 | Removed the fictional-site notice (top and footer) and the sentence "The site is an educational project and does not represent real business listings." from the pasted page text for BOTH versions, then restarted at trial 1 with the same A/B order. | In the first pilot trials every answer was "no" and the reasons cited the notice, so the test could not measure the headline. The change applies equally to A and B. The live site still shows the notice, as the assignment requires. |
+| 27 Nov 2026 | Trials ran in two batches: trials 1–61 on 25 November and trials 62–100 on 27 November, all with GPT-6. All 100 trials completed. | Recorded so the batch dates are documented. No trials were rerun or dropped, and results were read only after trial 100. |
+| 27 Nov 2026 | This change log was updated on 27 November to record the 25 November changes. | The changes were made on 25 November but logged after the trials finished. They are recorded here honestly with their real dates. |
